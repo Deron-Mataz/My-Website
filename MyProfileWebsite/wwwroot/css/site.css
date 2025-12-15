@@ -1,0 +1,163 @@
+/* ===== GLOBAL ===== */
+body {
+    padding-top: 80px;
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+    background: linear-gradient(135deg, #0d47a1, #1976d2); /* rich blue gradient */
+    color: #f0f0f0; /* light text for contrast */
+}
+
+.content {
+    max-width: 1100px;
+    margin: auto;
+}
+
+/* ===== HEADINGS ===== */
+h1, h2, h3 {
+    font-weight: 700;
+    color: #ffffff; /* white headings to stand out on blue */
+}
+
+/* ===== SECTIONS ===== */
+.section {
+    margin-bottom: 60px;
+}
+
+.cv-summary {
+    color: #dcdcdc; /* bright light grey */
+}
+.home-1 {
+    color: #dcdcdc; /* bright light grey */
+}
+
+
+/* ===== CARDS ===== */
+.card {
+    background-color: rgba(255, 255, 255, 0.95); /* slightly transparent white card */
+    color: #212529; /* dark text inside cards */
+    border: none;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 15px 35px rgba(0,0,0,0.12);
+}
+
+/* ===== BUTTONS ===== */
+.btn {
+    border-radius: 30px;
+    padding: 10px 24px;
+    transition: all 0.3s ease;
+    background-color: #ffc107; /* bright accent */
+    color: #0d47a1; /* text color */
+    font-weight: 600;
+    border: none;
+}
+
+    .btn:hover {
+        transform: translateY(-2px);
+        background-color: #ffca28; /* lighter accent */
+        color: #0d47a1;
+    }
+
+/* ===== PROFILE IMAGE ===== */
+.profile-img {
+    width: 220px;
+    height: 220px;
+    max-width: 50vw; /* scales down on small screens */
+    object-fit: cover;
+    border-radius: 50%;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+    image-rendering: auto; /* ensure browser renders sharply */
+}
+
+
+
+/* ===== NAVBAR ===== */
+.navbar {
+    background-color: #0d47a1; /* dark blue */
+}
+
+.navbar .navbar-brand {
+    color: #ffffff; /* white text */
+    font-weight: 700;
+    cursor: default; /* indicates it's not clickable */
+}
+
+.navbar .navbar-brand:hover {
+    color: #ffffff; /* no change on hover */
+    text-decoration: none;
+}
+
+
+.navbar .nav-link {
+    color: #ffffff; /* default nav link color */
+    transition: color 0.3s ease;
+    text-decoration: none; /* remove underline */
+}
+
+.navbar .nav-link.active {
+    color: #90caf9 !important; /* subtle active page color */
+    font-weight: 600;
+    border-bottom: 2px solid #20c997; /* subtle underline for active page only */
+}
+
+.navbar .nav-link:hover {
+    color: #64b5f6; /* hover accent color */
+    text-decoration: none; /* prevent underline */
+}
+
+
+/* ===== LINKS ===== */
+a {
+    color: #ffc107;
+    text-decoration: none;
+}
+
+a:hover {
+    color: #20c997;
+    text-decoration: underline;
+}
+
+/* ============================= */
+/* SCROLL PROGRESS BAR */
+/* ============================= */
+#scrollProgress {
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 4px;
+    width: 0%;
+    background: linear-gradient(90deg, #ffc107, #20c997, #ffca28);
+    z-index: 9999;
+}
+
+.contact-link {
+    color: #0d6efd;
+    font-weight: 500;
+    text-decoration: none;
+}
+
+    .contact-link:hover {
+        color: #0a58ca;
+        text-decoration: underline;
+    }
+
+.contact-icon {
+    color: #6f42c1; /* nice purple */
+}
+
+.contact-link {
+    color: #0d6efd;
+    font-weight: 500;
+    text-decoration: none;
+}
+
+    .contact-link:hover {
+        color: #0a58ca;
+        text-decoration: underline;
+    }
+
+

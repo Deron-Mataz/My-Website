@@ -1,0 +1,14 @@
+<svg width="36" height="36" viewBox="0 0 180 180" xmlns="http://www.w3.org/2000/svg">
+    <!-- Outer circle -->
+    <circle cx="90" cy="90" r="85" fill="#0d6efd" />
+    
+    <!-- Inner circle -->
+    <circle cx="90" cy="90" r="70" fill="#0a58ca" />
+    
+    <!-- Brackets + initials -->
+    <text x="90" y="100" font-family="'Consolas', 'Segoe UI', monospace"
+          font-size="42" fill="#ffffff" font-weight="700"
+          text-anchor="middle" letter-spacing="1">
+        {DM}
+    </text>
+</svg>

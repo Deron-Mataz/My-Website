@@ -1,0 +1,209 @@
+﻿@{
+    ViewData["Title"] = "Certifications & Achievements";
+}
+
+<!-- PAGE TITLE -->
+<div class="section text-center">
+    <h2>Certifications & Achievements</h2>
+    <hr />
+</div>
+
+<!-- SECTION TOGGLE BUTTONS -->
+<div class="text-center mb-4">
+    <button class="section-btn active" data-target="certifications">Certifications</button>
+    <button class="section-btn" data-target="achievements">Achievements</button>
+</div>
+
+<!-- SECTION CONTAINER -->
+<div class="section-container">
+
+    <!-- Certifications Section -->
+    <div id="certifications" class="section-content show">
+        <div class="row g-3">
+            <div class="col-12 col-md-6">
+                <div class="card certification-card">
+                    <h5>Coming Soon...</h5>
+                    <p>Certifications will be added here soon.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Achievements Section -->
+    <div id="achievements" class="section-content">
+        <div class="row g-3">
+            <div class="col-12 col-md-6">
+                <div class="card achievement-card">
+                    <h5>Diploma in Information Technology</h5>
+                    <p>Central University of Technology Free State, 2025</p>
+                    <a class="btn btn-success btn-sm mt-2" href="~/files/Diploma_CUT.pdf" target="_blank">View Full Document</a>
+                </div>
+            </div>
+            <div class="col-12 col-md-6">
+                <div class="card achievement-card">
+                    <h5>International Students Association Chairperson</h5>
+                    <p>Central University of Technology Free State, 2025</p>
+                    <a class="btn btn-success btn-sm mt-2" href="~/files/ISA_cert.pdf" target="_blank">View Full Document</a>
+                </div>
+            </div>
+            <div class="col-12 col-md-6">
+                <div class="card achievement-card">
+                    <h5>House Committee, Sub-Warden</h5>
+                    <p>Central University of Technology Free State, 2024</p>
+                    <a class="btn btn-success btn-sm mt-2" href="~/files/HC_cert.pdf" target="_blank">View Full Document</a>
+                </div>
+            </div>
+            <div class="col-12 col-md-6">
+                <div class="card achievement-card">
+                    <h5>Mentor, Loggies Residence</h5>
+                    <p>Central University of Technology Free State, 2023</p>
+                    <a class="btn btn-success btn-sm mt-2" href="~/files/Mentor_cert.pdf" target="_blank">View Full Document</a>
+                </div>
+            </div>
+            <div class="col-12 col-md-6">
+                <div class="card achievement-card">
+                    <h5>Junior City Council</h5>
+                    <p>City of Cape Town, 2018-2019</p>
+                    <a class="btn btn-success btn-sm mt-2" href="~/files/JCC_cert.pdf" target="_blank">View Full Document</a>
+                </div>
+            </div>
+            <div class="col-12 col-md-6">
+                <div class="card achievement-card">
+                    <h5>Smart Living Course</h5>
+                    <p>City of Cape Town, Two Oceans Aquarium, 2015</p>
+                    <a class="btn btn-success btn-sm mt-2" href="~/files/AQ_cert.pdf" target="_blank">View Full Document</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</div>
+
+<!-- STYLES -->
+<style>
+/* Toggle Buttons */
+.section-btn {
+    padding: 10px 25px;
+    border: none;
+    border-radius: 8px;
+    background-color: #0d6efd;
+    color: #fff;
+    cursor: pointer;
+    font-weight: 500;
+    margin: 0 5px;
+    box-shadow: 0 3px 6px rgba(0,0,0,0.15);
+    transition: all 0.3s ease;
+}
+.section-btn:hover {
+    background-color: #0b5ed7;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 10px rgba(0,0,0,0.2);
+}
+.section-btn.active {
+    background-color: #084298;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 12px rgba(0,0,0,0.25);
+    border-bottom: 3px solid #ffd700; /* underline active */
+}
+
+/* Section Container */
+.section-container {
+    position: relative;
+    min-height: 600px;
+    overflow: hidden; /* prevent page scroll */
+}
+
+/* Section Content */
+.section-content {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    max-height: 600px;
+    overflow-y: auto; /* scrollable content */
+    padding: 10px;
+    opacity: 0;
+    transform: translateX(100%);
+    transition: transform 0.5s ease, opacity 0.5s ease;
+}
+.section-content.show {
+    transform: translateX(0%);
+    opacity: 1;
+}
+
+/* Modern Scrollbar */
+.section-content::-webkit-scrollbar {
+    width: 8px;
+}
+.section-content::-webkit-scrollbar-track {
+    background: rgba(255,255,255,0.1);
+    border-radius: 4px;
+}
+.section-content::-webkit-scrollbar-thumb {
+    background: rgba(255,255,255,0.3);
+    border-radius: 4px;
+}
+.section-content::-webkit-scrollbar-thumb:hover {
+    background: rgba(255,255,255,0.5);
+}
+
+/* Cards */
+.certification-card {
+    background-color: #0d6efd;
+    color: #fff;
+    border-radius: 12px;
+    padding: 20px;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.achievement-card {
+    background-color: #0057b7; /* Chelsea Blue */
+    color: #fff;
+    border-radius: 12px;
+    padding: 20px;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+}
+
+/* Buttons inside cards */
+.btn-success {
+    background-color: #20c997;
+    border-color: #20c997;
+    color: #fff;
+}
+.btn-success:hover {
+    background-color: #198754;
+    border-color: #198754;
+}
+
+/* Links inside cards */
+.card a {
+    text-decoration: none;
+}
+.card a:hover {
+    text-decoration: underline;
+}
+</style>
+
+<!-- SCRIPT -->
+<script>
+const buttons = document.querySelectorAll('.section-btn');
+const sections = document.querySelectorAll('.section-content');
+
+buttons.forEach(btn => {
+    btn.addEventListener('click', () => {
+        // remove active class from all buttons
+        buttons.forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+
+        // hide all sections
+        sections.forEach(sec => sec.classList.remove('show'));
+
+        // show target section
+        const target = document.getElementById(btn.dataset.target);
+        target.classList.add('show');
+    });
+});
+</script>
